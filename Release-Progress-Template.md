@@ -43,7 +43,8 @@
 
 ### Docker
 
- - [ ] Update the Docker images
+ - [ ] Update the ceylon/ceylon images
+ - [ ] Update the ceylon/source-runner images
 
 ### Openshift
 
