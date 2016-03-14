@@ -1,0 +1,67 @@
+### Pre-release
+
+ - [ ] Create release branch (`vX.Y.Z`)
+ - [ ] Run all the tests
+ - [ ] Tag the release
+
+### Distribution
+
+ - [ ] Build the release ZIP
+ - [ ] Copy the ZIP to the server
+ - [ ] Update ceylon/ceylon-debian-repo
+ - [ ] Build DEB package
+ - [ ] Copy DEB to the server
+ - [ ] Create APT repo
+ - [ ] Copy APT repo to the server
+ - [ ] Update ceylon/ceylon-rpm-repo
+ - [ ] Build RPM package
+ - [ ] Copy RPM to the server
+ - [ ] Create YUM repo
+ - [ ] Copy YUM repo to the server
+
+### The Herd
+
+ - [ ] Upload Ceylon to the Herd
+ - [ ] Upload the SDK to the Herd
+ - [ ] Publish the Herd upload
+
+### Website
+
+ - [ ] Update the website
+ - [ ] Write blog
+ - [ ] Publish the website
+
+### Brew formula
+
+ - [ ] Update Brew formula
+ - [ ] Made Pull Request
+ - [ ] Brew formula accepted
+
+### SDKMAN
+
+ - [ ] Update the SDKMAN candidate
+
+### Docker
+
+ - [ ] Update the Docker images
+
+### Openshift
+
+ - [ ] Update ceylon/openshift-cartridge
+ - [ ] Update ceylon/ceylon.openshift
+
+### Web IDE
+
+ - [ ] Update the Web IDE
+
+### Release announcements
+
+ - [ ] Announce on Twitter
+ - [ ] Announce on G+
+ - [ ] Announce on Facebook
+
+### Post-release
+
+ - [ ] Change the milestone for all remaining open issues
+ - [ ] Close the milestones on every project
+ - [ ] Bump the versions in module.ceylon for every project
