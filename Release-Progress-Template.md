@@ -1,3 +1,5 @@
+**This is the [checklist](https://github.com/ceylon/ceylon/wiki/Release-Progress-Template) for the [Release Document](https://github.com/ceylon/ceylon/blob/master/dist/RELEASE.md)**
+
 ### Pre-release
 
  - [ ] Create release branch (`vX.Y.Z`)
