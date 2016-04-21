@@ -33,6 +33,10 @@
  - [ ] Write blog
  - [ ] Publish the website
 
+### GitHub Release Notes
+
+ - [ ] Created Release Notes
+
 ### Brew formula
 
  - [ ] Update Brew formula
