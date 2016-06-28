@@ -1,6 +1,6 @@
 ## Integration with NPM
 
-When compiling to JS, Ceylon can use the NPM repository. Simply add `npm:` as a repository to the JS compiler options, and you can import NPM modules like this in your module definition:
+When compiling to JS, Ceylon can use the NPM repository. Simply add `npm:` as a repository to the JS compiler options (e.g. `--rep=npm:` to the `compile-js` command), and you can import NPM modules like this in your module definition:
 
 `import "npm:some-module" "1.2.3";`
 
