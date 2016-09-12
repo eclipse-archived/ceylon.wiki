@@ -2,7 +2,7 @@
 
 ### Pre-release
 
- - [ ] Create release branch (`vX.Y.Z`)
+ - [ ] Create release branch (`version-X.Y.Z`)
  - [ ] Run all the tests
  - [ ] Tag the release
 
