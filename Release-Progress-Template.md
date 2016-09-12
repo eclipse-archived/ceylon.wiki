@@ -51,6 +51,7 @@
 
  - [ ] Update the ceylon/ceylon images
  - [ ] Update the ceylon/source-runner images
+ - [ ] Update the ceylon/s2i-ceylon images
 
 ### Openshift
 
