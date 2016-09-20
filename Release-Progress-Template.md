@@ -2,6 +2,7 @@
 
 ### Pre-release
 
+ - [ ] Check that all plugin files in `dist/bin/` are up to date
  - [ ] Create release branch (`version-X.Y.Z`)
  - [ ] Run all the tests
  - [ ] Tag the release
