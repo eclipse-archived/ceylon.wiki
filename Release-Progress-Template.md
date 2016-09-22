@@ -31,6 +31,7 @@
 ### Website
 
  - [ ] Update the website
+ - [ ] Remember to update spec including ePub (using pandoc)
  - [ ] Write blog
  - [ ] Publish the website
 
