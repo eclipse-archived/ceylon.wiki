@@ -3,7 +3,7 @@
 When compiling to JS, Ceylon can use the NPM repository. You can simply import NPM modules like this in your module definition:
 
 ```ceylon
-import "npm:some-module" "1.2.3";
+import npm:"some-module" "1.2.3";
 ```
 
 Modules that respect the CommonJS format will work seamlessly. You can import stuff from these modules in your code. If the NPM module has dashes in its name, replace them with dots so they're valid Ceylon package names.
