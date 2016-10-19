@@ -27,6 +27,6 @@ Ceylon|OSGi|
 23.108.5.337.4|23.108.5.337-n004-6-[timestamp]|
 abc|0.0.0.8-abc-6-[timestamp]|
 
-Edit 2016/08/16: changed the rule about how to join all the parts together
-Edit 2016/09/27: fixed the timestamp suffix numbering
+Edit 2016/08/16: changed the rule about how to join all the parts together  
+Edit 2016/09/27: fixed the timestamp suffix numbering  
 Edit 2016/10/19: added `n` prefix for numbers in the qualifier
