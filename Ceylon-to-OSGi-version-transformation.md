@@ -1,9 +1,11 @@
+*This page is a summary of the discussion found in issue [ceylon/ceylon#6006](https://github.com/ceylon/ceylon/issues/6006)*
+
 The algorithm for changing a Ceylon version (not just for the distribution but *any* version) to an OSGi compatible version is the following:
 
  1. split the Ceylon version on `.` and `-` and on any switch from letter to digit or vice-versa
  2. make sure the first 3 parts are numbers, if not, insert enough "0"s before the first non-number part or on the end to get to 3
  3. for each part after the first 3 that is a number left pad with 0s to 3 digits (3 should be enough, right?) and prefix with the letter `n`
- 4. for each part consisting of letters look the text up in the qualifier table below and if found replace the text with the index in the table, if not found replace with `qualifiers.size() + "-" + part`
+ 4. for each part consisting of letters look the text up in the qualifier table below and if found replace the text with the index in the table, if not found prefix the part with `"7-"`
  5. join all the parts together separating the first 4 by a dot `.` and all the rest by a dash `-`
  6. if the last part added was not a qualifier we add an extra `-5`. This to make sure that a version that has no qualifier will be in 5th place, same as `ga` and `final`.
 
@@ -33,11 +35,8 @@ Following the same rules:
 
 Ceylon|OSGi|
 ------------|----------------|
-1.15.xyz|1.15.0.8-xyz-6|
-1.1-rc|1.1.0.3-6|
-23.108.5.337.4|23.108.5.337-n004-6|
-abc|0.0.0.8-abc-6|
+1.15.xyz|1.15.0.7-xyz|
+1.1-rc|1.1.0.3-5|
+23.108.5.337.4|23.108.5.337-n004-5|
+abc|0.0.0.8-abc-5|
 
-Edit 2016/08/16: changed the rule about how to join all the parts together  
-Edit 2016/09/27: fixed the timestamp suffix numbering  
-Edit 2016/10/19: added `n` prefix for numbers in the qualifier
