@@ -16,7 +16,7 @@ Since the JS compiler has no way of knowing if those are valid declarations in t
 
 ### Non-standard modules
 
-Modules that don't follow the CommonJS format and instead return a single function have to be treated in a different way: If the function is _just_ a simple function with no members, then it is put inside an object, under a key with the module's name. If the name contains dashes, it is changed to camel case (i.e. `left-pad` is changed to `leftPad`). If the function contains some members (for example the `express` module`) then the function itself is added as a member under the module's name.
+Modules that don't follow the CommonJS format and instead return a single function have to be treated in a different way: If the function is _just_ a simple function with no members, then it is put inside an object, under a key with the module's name. If the name contains dashes, it is changed to camel case (i.e. `left-pad` is changed to `leftPad`). If the function contains some members (for example, the `express` module) then the function itself is added as a member under the module's name.
 
 ### Calling NPM
 
