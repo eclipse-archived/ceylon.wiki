@@ -4,6 +4,7 @@
 
  - [ ] Check that all plugin files in `dist/bin/` are up to date
  - [ ] Create release branch (`version-X.Y.Z`)
+ - [ ] Apply and push version changes
  - [ ] Run all the tests
  - [ ] Tag the release
 
