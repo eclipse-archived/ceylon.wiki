@@ -75,4 +75,3 @@
 
  - [ ] Change the milestone for all remaining open issues
  - [ ] Close the milestones on every project
- - [ ] Bump the versions in module.ceylon for every project
