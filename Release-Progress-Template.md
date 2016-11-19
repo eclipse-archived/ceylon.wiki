@@ -49,6 +49,7 @@
 ### SDKMAN
 
  - [ ] Update the SDKMAN candidate
+ - [ ] Announce the SDKMAN candidate
 
 ### Docker
 
