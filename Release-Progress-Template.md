@@ -62,6 +62,10 @@
  - [ ] Update ceylon/openshift-cartridge
  - [ ] Update ceylon/ceylon.openshift
 
+### Ceylon Swarm
+
+ - [ ] Update Ceylon Swarm
+
 ### Web IDE
 
  - [ ] Update the Web IDE
