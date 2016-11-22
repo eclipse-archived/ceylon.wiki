@@ -70,6 +70,11 @@
 
  - [ ] Update the Web IDE
 
+### Maven support
+
+ - [ ] Maven repository
+ - [ ] Maven plugin
+
 ### Release announcements
 
  - [ ] Announce on Twitter
