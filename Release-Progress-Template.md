@@ -35,6 +35,27 @@
  - [ ] Upload the SDK to the Herd
  - [ ] Publish the Herd upload
 
+### IDEs
+
+ - [ ] Update ceylon-ide-common
+ - [ ] Build ceylon-ide-common
+ - [ ] Update ceylon.formatter
+ - [ ] Build ceylon.formatter
+ - [ ] Update ceylon.tool.converter.java2ceylon
+ - [ ] Build ceylon.tool.converter.java2ceylon
+ - [ ] Update ceylon-ide-eclipse
+ - [ ] Build ceylon-ide-eclipse
+ - [ ] Deploy ceylon-ide-eclipse to DEV
+ - [ ] Build ceylon-ide-eclipse to PROD
+ - [ ] Update ceylon-ide-intellij
+ - [ ] Build ceylon-ide-intellij
+ - [ ] Deploy ceylon-ide-intellij
+
+### OSGi repos
+
+- [ ] Deploy distribution OSGi repo
+- [ ] Deploy SDK OSGi repo
+
 ### Website
 
  - [ ] Update the website
