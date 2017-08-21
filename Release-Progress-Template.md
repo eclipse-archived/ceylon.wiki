@@ -78,6 +78,11 @@
  - [ ] Update the SDKMAN candidate
  - [ ] Announce the SDKMAN candidate
 
+### ArchLinux
+
+ - [ ] Ask Alex Szczuczko for a package
+ - [ ] Package published
+
 ### Openshift
 
  - [ ] Update ceylon/openshift-cartridge
