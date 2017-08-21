@@ -46,7 +46,7 @@
  - [ ] Update ceylon-ide-eclipse
  - [ ] Build ceylon-ide-eclipse
  - [ ] Deploy ceylon-ide-eclipse to DEV
- - [ ] Build ceylon-ide-eclipse to PROD
+ - [ ] Deploy ceylon-ide-eclipse to PROD
  - [ ] Update ceylon-ide-intellij
  - [ ] Build ceylon-ide-intellij
  - [ ] Deploy ceylon-ide-intellij
